@@ -1,0 +1,26 @@
+{
+  "screens": [
+    {
+      "title": "Workspace & Meeting Room Kanban",
+      "slug": "workspace-meeting-room-kanban"
+    },
+    {
+      "title": "Enterprise Settings & KVKK Vault",
+      "slug": "enterprise-settings-kvkk-vault"
+    },
+    {
+      "title": "Engagement Analytics & Metrics",
+      "slug": "engagement-analytics-metrics"
+    },
+    {
+      "title": "CastForge Marketing Landing Page",
+      "slug": "castforge-marketing-landing-page"
+    }
+  ],
+  "routes": [
+    "frontend/src/app/dashboard/cycle-heatmap/page.tsx",
+    "frontend/src/app/dashboard/page.tsx",
+    "frontend/src/app/dashboard/settings/page.tsx",
+    "frontend/src/app/page.tsx"
+  ]
+}

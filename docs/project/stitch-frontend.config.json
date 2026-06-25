@@ -1,0 +1,118 @@
+{
+  "displayName": "CastForge",
+  "projectSlug": "castforge",
+  "tokenKey": "castforge_token",
+  "userKey": "castforge_user",
+  "themeKey": "castforge_theme",
+  "demoEmail": "demo@castforge.com.tr",
+  "companyName": "Video Toplantı A.Ş.",
+  "tagline": "Premium Akıl",
+  "meta": {
+    "title": "CastForge — Akıllı Video Toplantı Intelligence",
+    "description": "Toplantı yorgunluğu inbox, katılım engagement ısı haritası ve kayıt cascade radarı — Zoom kalitesinde Türkçe SaaS."
+  },
+  "landing": {
+    "heroBadge": "Zoom kalitesinde, toplantı intelligence ile",
+    "heroTitlePrefix": "Ekipler için",
+    "heroHighlight": "fatigue-aware",
+    "heroTitleSuffix": "video toplantı yönetimi",
+    "heroSubtitle": "CastForge; toplantı yorgunluğu inbox, katılım engagement ısı haritası, kayıt cascade radarı ve KVKK denetçisini tek platformda birleştirir.",
+    "featuresSectionTitle": "Zoom'u aşan üç mutasyon",
+    "featuresSectionSubtitle": "Built-in toplantı yorgunluğu intelligence, katılım analitiği ve kayıt cascade — harici eklenti gerektirmez.",
+    "features": [
+      {
+        "icon": "Sparkles",
+        "title": "Toplantı Yorgunluğu Inbox",
+        "desc": "Çakışan toplantıları severity skoruyla önceliklendirin — async alternatif önerileri ve ajanda tekrar tespiti."
+      },
+      {
+        "icon": "TrendingUp",
+        "title": "Katılım Engagement Isı Haritası",
+        "desc": "Toplantı × katılımcı grid, konuşma dengesi skoru ve kamera drift uyarıları."
+      },
+      {
+        "icon": "GitBranch",
+        "title": "Kayıt Cascade Radarı",
+        "desc": "Kayıt silme veya link iptalinde downstream wiki/kanal referans etki önizlemesi."
+      },
+      {
+        "icon": "Video",
+        "title": "Toplantı Odası Yönetimi",
+        "desc": "Standup, Demo ve All-Hands odaları — katılımcı inspector ve seri planlama."
+      },
+      {
+        "icon": "Shield",
+        "title": "KVKK Uyumlu Denetim İzi",
+        "desc": "Her toplantı kaydı ve katılımcı verisi denetim izinde — kurumsal compliance hazır."
+      },
+      {
+        "icon": "Layers",
+        "title": "Gerçek Zamanlı Katılım",
+        "desc": "Konuşma süresi, kamera durumu ve engagement skoru — tek workspace'te."
+      }
+    ],
+    "plans": [
+      {
+        "name": "Başlangıç",
+        "price": "Ücretsiz",
+        "period": "",
+        "highlight": false,
+        "items": ["3 oda", "10 toplantı/ay", "Temel yorgunluk inbox", "Katılım geçmişi", "E-posta desteği"]
+      },
+      {
+        "name": "Pro",
+        "price": "₺390",
+        "period": "/ay",
+        "highlight": true,
+        "items": ["Sınırsız oda", "100 toplantı/ay", "Engagement heatmap", "Async alternatif kuralları", "AI özet kredileri", "Öncelikli destek"]
+      },
+      {
+        "name": "Kurumsal",
+        "price": "Özel",
+        "period": "",
+        "highlight": false,
+        "items": ["Sınırsız kullanıcı", "Cascade radar + SSO", "API anahtar matrisi", "Org analytics", "Webhook", "Özel hesap yöneticisi"]
+      }
+    ]
+  },
+  "sidebar": {
+    "primaryAction": "+ Yeni Toplantı",
+    "navItems": [
+      { "href": "/dashboard", "label": "Toplantı Odası", "icon": "Video", "badge": false },
+      { "href": "/dashboard/triage", "label": "Yorgunluk Inbox", "icon": "Inbox", "badge": true },
+      { "href": "/dashboard/cycle-heatmap", "label": "Engagement Isı Haritası", "icon": "TrendingUp", "badge": false },
+      { "href": "/dashboard/dependencies", "label": "Kayıt Cascade", "icon": "GitBranch", "badge": false }
+    ],
+    "bottomItems": [
+      { "href": "/dashboard/settings", "label": "Ayarlar", "icon": "Settings" },
+      { "href": "/dashboard/team", "label": "Ekip", "icon": "Users" }
+    ]
+  },
+  "workspace": {
+    "documentTitle": "Akıllı Video Toplantı Mimarisi",
+    "presenceText": "Ahmet Yılmaz toplantıda…",
+    "paragraphs": [
+      "CastForge, remote ekiplerin video toplantı operasyonunu bir üst seviyeye taşıyan intelligence platformudur.",
+      "Platform; toplantı yorgunluğu tespiti, katılım analitiği ve kayıt cascade önizlemesini tek çalışma alanında birleştirir.",
+      "Yorgunluk inbox modülü, çakışan toplantıları severity skoruna göre önceliklendirir."
+    ],
+    "codeSnippet": "function suggestAsync(meeting) {\n  return fatigueEngine.alternative(meeting);\n}",
+    "conflictInbox": {
+      "label": "Yorgunluk Gelen Kutusu",
+      "summary": "Standup × Demo — Ajanda çakışması",
+      "severity": "Yüksek",
+      "lines": ["09:00", "09:30"],
+      "actionLabel": "Async Öner"
+    },
+    "versions": []
+  },
+  "stitchScreens": {
+    "enabled": true,
+    "routes": [
+      { "match": "Workspace", "route": "frontend/src/app/dashboard/page.tsx" },
+      { "match": "Metrics", "route": "frontend/src/app/dashboard/cycle-heatmap/page.tsx" },
+      { "match": "Settings", "route": "frontend/src/app/dashboard/settings/page.tsx" },
+      { "match": "Landing", "route": "frontend/src/app/page.tsx" }
+    ]
+  }
+}
